@@ -1,0 +1,10 @@
+
+[user]
+	name = Andres Navas
+	email = 136179236+craftube23@users.noreply.github.com
+[init]
+	defaultBranch = main
+[core]
+	editor = code --wait
+[int]
+	defaultBranch = main
